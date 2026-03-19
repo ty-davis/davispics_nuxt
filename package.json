@@ -12,6 +12,7 @@
   "dependencies": {
     "@iconify/json": "^2.2.451",
     "@iconify/tailwind4": "^1.2.3",
+    "@nuxtjs/sitemap": "^7.6.0",
     "@primeuix/themes": "^2.0.3",
     "@primevue/nuxt-module": "^4.5.4",
     "@tailwindcss/vite": "^4.2.2",

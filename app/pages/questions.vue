@@ -18,6 +18,13 @@ const loading = ref(false)
 
 useHead({ title: 'Questions — Davis Pictures' })
 
+useSeoMeta({
+  description: 'Have a question about a photo session with Davis Pictures? Send us a message and we\'ll get back to you promptly.',
+  ogTitle: 'Questions — Davis Pictures',
+  ogDescription: 'Have a question about a photo session with Davis Pictures? Send us a message and we\'ll get back to you promptly.',
+  ogUrl: 'https://davispics.com/questions',
+})
+
 onMounted(() => {
   const config = useRuntimeConfig()
   const script = document.createElement('script')

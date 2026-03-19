@@ -39,4 +39,12 @@ const error = computed(() => !albumData.value ? `The album "${route.params.album
 useHead(() => ({
   title: albumName.value ? `${albumName.value} — Davis Pictures` : 'Album — Davis Pictures'
 }))
+
+useSeoMeta({
+  description: albumName.value ? `Browse the ${albumName.value} photography portfolio by Davis Pictures.` : '',
+  ogTitle: albumName.value ? `${albumName.value} — Davis Pictures` : 'Album — Davis Pictures',
+  ogDescription: albumName.value ? `Browse the ${albumName.value} photography portfolio by Davis Pictures.` : '',
+  ogImage: albumData.value?.thumbnail ? `https://blob.davispics.com/${albumData.value.thumbnail}` : 'https://blob.davispics.com/couple_6-20-2025_small/couple_6-20-2025-1952-small.webp',
+  ogUrl: `https://davispics.com/album/${route.params.albumName}`,
+})
 </script>

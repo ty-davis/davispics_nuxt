@@ -6,13 +6,22 @@ export default defineNuxtConfig({
   compatibilityDate: '2025-07-15',
   devtools: { enabled: true },
 
+  site: {
+    url: 'https://davispics.com',
+    name: 'Davis Pictures',
+  },
+
   css: ['~/assets/css/main.css'],
 
   vite: {
     plugins: [tailwindcss()],
   },
 
-  modules: ['@primevue/nuxt-module'],
+  modules: ['@primevue/nuxt-module', '@nuxtjs/sitemap'],
+
+  sitemap: {
+    exclude: ['/upload'],
+  },
 
   primevue: {
     options: {

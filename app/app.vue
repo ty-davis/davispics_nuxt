@@ -9,8 +9,12 @@
 import Nav from '~/components/Nav.vue'
 
 useHead({
-  bodyAttrs: {
-    class: 'bg-gray-200'
-  }
+  bodyAttrs: { class: 'bg-gray-200' }
+})
+
+useSeoMeta({
+  ogSiteName: 'Davis Pictures',
+  ogType: 'website',
+  twitterCard: 'summary_large_image',
 })
 </script>

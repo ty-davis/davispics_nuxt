@@ -36,6 +36,14 @@ const loading = ref(false)
 
 useHead({ title: 'Book a Session — Davis Pictures' })
 
+useSeoMeta({
+  description: 'Book a photo session with Davis Pictures. Couples, newborn, family, wedding, graduation, events and more. View our pricing and availability.',
+  ogTitle: 'Book a Session — Davis Pictures',
+  ogDescription: 'Book a photo session with Davis Pictures. Couples, newborn, family, wedding, graduation, events and more.',
+  ogImage: 'https://blob.davispics.com/couple_6-20-2025_small/couple_6-20-2025-1952-small.webp',
+  ogUrl: 'https://davispics.com/book',
+})
+
 onMounted(() => {
   const config = useRuntimeConfig()
   const script = document.createElement('script')

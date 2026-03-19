@@ -14,6 +14,14 @@ const error = computed(() => !albumData.value ? `The project "${route.params.pro
 useHead(() => ({
   title: albumName.value ? `${albumName.value} — Davis Pictures` : 'ART 2450 — Davis Pictures'
 }))
+
+useSeoMeta({
+  description: albumName.value ? `${albumName.value} — a photography project by Ty Davis.` : '',
+  ogTitle: albumName.value ? `${albumName.value} — Davis Pictures` : 'ART 2450 — Davis Pictures',
+  ogDescription: albumName.value ? `${albumName.value} — a photography project by Ty Davis.` : '',
+  ogImage: images.value[0]?.url ?? 'https://blob.davispics.com/couple_6-20-2025_small/couple_6-20-2025-1952-small.webp',
+  ogUrl: `https://davispics.com/art2450/${route.params.project}`,
+})
 </script>
 
 <template>

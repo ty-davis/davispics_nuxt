@@ -20,6 +20,13 @@ useHead({
     { name: 'description', content: 'Professional photography by Ty & Trish Davis — couples, newborn, family, wedding, graduation & more.' }
   ]
 })
+
+useSeoMeta({
+  ogTitle: 'Davis Pictures',
+  ogDescription: 'Professional photography by Ty & Trish Davis — couples, newborn, family, wedding, graduation, events & more.',
+  ogImage: 'https://blob.davispics.com/couple_6-20-2025_small/couple_6-20-2025-1952-small.webp',
+  ogUrl: 'https://davispics.com/',
+})
 </script>
 <template>
   <ImageScroll name="" :images="main_images"/>
